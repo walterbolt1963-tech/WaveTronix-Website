@@ -5,23 +5,24 @@ document.addEventListener('DOMContentLoaded', function () {
     'Privato': [
       'Diagnostica PC e notebook',
       'Pulizia sistema, aggiornamenti e sicurezza',
-      'Recupero dati e backup domestico',
+      'Salvataggio dati e backup domestico',
       'Ottimizzazione Wi-Fi e dispositivi'
     ],
     'Studio Professionale': [
       'Continuità operativa delle postazioni',
       'Piani di backup locali e sicuri',
-      'Rete interna, condivisioni e stampanti',
+      'Configurazione piccole reti LAN Windows e apparati',
+      'Condivisioni di rete e stampanti',
       'Assistenza rapida su urgenze operative'
     ],
     'Negozio': [
       'Postazioni cassa e back-office',
-      'Copertura Wi-Fi e cablaggi ordinati',
+      'Configurazione piccole reti LAN Windows e Wi-Fi',
       'Prevenzione guasti e ripristino rapido',
       'Supporto tecnico e configurazioni'
     ],
     'Micro Impresa': [
-      'Infrastruttura IT essenziale e scalabile',
+      'Configurazione piccole reti LAN Windows e apparati',
       'Gestione postazioni e account aziendali',
       'Sicurezza dati e continuità del lavoro',
       'Interventi on-site o da remoto mirati'

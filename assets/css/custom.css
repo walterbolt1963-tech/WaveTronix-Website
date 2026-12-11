@@ -227,3 +227,16 @@ body {
 [id] {
   scroll-margin-top: 84px;
 }
+
+/* Link nella card contatti coerenti con la palette WaveTronix */
+#contatti .card a {
+  color: #3d730e;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+#contatti .card a:hover,
+#contatti .card a:focus {
+  color: var(--wt-green-hover);
+  text-decoration: underline;
+}
