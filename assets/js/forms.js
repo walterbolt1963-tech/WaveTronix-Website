@@ -6,28 +6,32 @@ document.addEventListener('DOMContentLoaded', function () {
       'Diagnostica PC e notebook',
       'Pulizia sistema, aggiornamenti e sicurezza',
       'Salvataggio dati e backup domestico',
-      'Ottimizzazione Wi-Fi e dispositivi'
+      'Ottimizzazione Wi-Fi e dispositivi',
+      'Altro - Specificare'
     ],
     'Studio Professionale': [
       'Presidio helpdesk L1/L2 e continuità postazioni',
       'Piani di backup locali e sicuri',
       'Configurazione piccole reti LAN Windows e apparati',
       'Condivisioni di rete e stampanti',
-      'Assistenza rapida su urgenze operative'
+      'Assistenza rapida su urgenze operative',
+      'Altro - Specificare'
     ],
     'Negozio': [
       'Realizzazione sito web statico o piccolo eShop',
       'Postazioni cassa e back-office',
       'Configurazione piccole reti LAN Windows e Wi-Fi',
       'Prevenzione guasti e ripristino rapido',
-      'Supporto tecnico e configurazioni'
+      'Supporto tecnico e configurazioni',
+      'Altro - Specificare'
     ],
     'Micro Impresa': [
       'Realizzazione sito web statico o piccolo eShop',
       'Presidio helpdesk L1/L2 e gestione postazioni',
       'Configurazione piccole reti LAN Windows e apparati',
       'Sicurezza dati e continuità del lavoro',
-      'Interventi on-site o da remoto mirati'
+      'Interventi on-site o da remoto mirati',
+      'Altro - Specificare'
     ]
   };
 
