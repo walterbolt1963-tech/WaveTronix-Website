@@ -9,21 +9,23 @@ document.addEventListener('DOMContentLoaded', function () {
       'Ottimizzazione Wi-Fi e dispositivi'
     ],
     'Studio Professionale': [
-      'Continuità operativa delle postazioni',
+      'Presidio helpdesk L1/L2 e continuità postazioni',
       'Piani di backup locali e sicuri',
       'Configurazione piccole reti LAN Windows e apparati',
       'Condivisioni di rete e stampanti',
       'Assistenza rapida su urgenze operative'
     ],
     'Negozio': [
+      'Realizzazione sito web statico o piccolo eShop',
       'Postazioni cassa e back-office',
       'Configurazione piccole reti LAN Windows e Wi-Fi',
       'Prevenzione guasti e ripristino rapido',
       'Supporto tecnico e configurazioni'
     ],
     'Micro Impresa': [
+      'Realizzazione sito web statico o piccolo eShop',
+      'Presidio helpdesk L1/L2 e gestione postazioni',
       'Configurazione piccole reti LAN Windows e apparati',
-      'Gestione postazioni e account aziendali',
       'Sicurezza dati e continuità del lavoro',
       'Interventi on-site o da remoto mirati'
     ]

@@ -228,15 +228,15 @@ body {
   scroll-margin-top: 84px;
 }
 
-/* Link nella card contatti coerenti con la palette WaveTronix */
+/* Link nella card contatti: verde più vivo e leggibile su sfondo chiaro */
 #contatti .card a {
-  color: #3d730e;
-  font-weight: 500;
+  color: #266800;
+  font-weight: 600;
   text-decoration: none;
 }
 
 #contatti .card a:hover,
 #contatti .card a:focus {
-  color: var(--wt-green-hover);
+  color: #4a8f10;
   text-decoration: underline;
 }
