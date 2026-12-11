@@ -37,6 +37,13 @@
       </div>
     </div>
   </nav>
+  
+  <!-- =====================================================================
+       SEZIONE FUTURA: WT Donatellus (attivare rimuovendo d-none quando pronta)
+       ===================================================================== -->
+  <section id="donatellus" class="d-none">
+    <!-- Qui andrà il contenuto dedicato a WT Donatellus -->
+  </section>
 
   <!-- Hero Section -->
   <header id="top" class="wt-hero">
@@ -148,7 +155,7 @@
       </div>
     </section>
 
-    <!-- Contatti / Area moduli (da collegare a forms.js + Web3Forms) -->
+    <!-- Contatti / Richiesta Supporto -->
     <section id="contatti" class="py-5">
       <div class="container">
         <h2 class="wt-section-title">Richiedi un contatto</h2>
@@ -157,39 +164,74 @@
         <div class="row g-4">
           <div class="col-lg-7">
             <div class="card border-0 shadow-sm p-4">
-              <!-- Qui collegheremo il modulo con il tuo forms.js e Web3Forms -->
-              <form id="wtContactForm" novalidate>
-                <div class="row g-3">
-                  <div class="col-sm-6">
-                    <label for="nome" class="form-label small fw-medium">Nome o Referente *</label>
-                    <input type="text" class="form-control" id="nome" name="nome" required />
+              <form id="formSupportoWaveTronix" action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="d47d9635-8397-4c35-8b31-fd61c02a2dbc" />
+                <input type="hidden" id="wtEmailSubject" name="subject" value="Nuova richiesta da WaveTronix ICT Solutions" />
+                <input type="hidden" name="from_name" value="Sito WaveTronix ICT Solutions" />
+
+                <!-- Step 1: Profilo -->
+                <div class="mb-4">
+                  <label class="form-label small fw-bold d-block mb-2">1. Seleziona il tuo profilo *</label>
+                  <div class="d-flex flex-wrap gap-2">
+                    <input type="radio" class="btn-check" name="profilo_cliente" id="profPrivato" value="Privato" required />
+                    <label class="btn btn-outline-secondary btn-sm" for="profPrivato">Privato</label>
+
+                    <input type="radio" class="btn-check" name="profilo_cliente" id="profStudio" value="Studio Professionale" />
+                    <label class="btn btn-outline-secondary btn-sm" for="profStudio">Studio Professionale</label>
+
+                    <input type="radio" class="btn-check" name="profilo_cliente" id="profNegozio" value="Negozio" />
+                    <label class="btn btn-outline-secondary btn-sm" for="profNegozio">Negozio</label>
+
+                    <input type="radio" class="btn-check" name="profilo_cliente" id="profImpresa" value="Micro Impresa" />
+                    <label class="btn btn-outline-secondary btn-sm" for="profImpresa">Micro Impresa</label>
                   </div>
-                  <div class="col-sm-6">
-                    <label for="email" class="form-label small fw-medium">Email *</label>
-                    <input type="email" class="form-control" id="email" name="email" required />
-                  </div>
-                  <div class="col-sm-6">
-                    <label for="telefono" class="form-label small fw-medium">Telefono</label>
-                    <input type="tel" class="form-control" id="telefono" name="telefono" />
-                  </div>
-                  <div class="col-sm-6">
-                    <label for="profilo" class="form-label small fw-medium">Profilo</label>
-                    <select class="form-select" id="profilo" name="profilo">
-                      <option value="Privato">Privato</option>
-                      <option value="Studio Professionale">Studio Professionale</option>
-                      <option value="Negozio">Negozio</option>
-                      <option value="Micro Impresa">Micro Impresa</option>
-                    </select>
-                  </div>
-                  <div class="col-12">
-                    <label for="messaggio" class="form-label small fw-medium">Descrizione della richiesta *</label>
-                    <textarea class="form-control" id="messaggio" name="messaggio" rows="4" required></textarea>
-                  </div>
-                  <div class="col-12">
-                    <button type="submit" class="btn btn-wt-primary px-4">Invia richiesta</button>
+                </div>
+
+                <!-- Step 2: Servizio / Esigenza -->
+                <div id="stepServizio" class="mb-4 d-none">
+                  <label for="selectServizio" class="form-label small fw-bold">2. Ambito o tipologia di intervento *</label>
+                  <select class="form-select" id="selectServizio" name="servizio_richiesto" disabled required>
+                    <option value="" selected disabled>-- Scegli prima un profilo --</option>
+                  </select>
+                </div>
+
+                <!-- Step 3: Dati di contatto e dettagli -->
+                <div id="stepContatto" class="d-none">
+                  <label class="form-label small fw-bold d-block mb-2">3. I tuoi riferimenti e dettagli</label>
+                  <div class="row g-3">
+                    <div class="col-sm-6">
+                      <label for="clienteNome" class="form-label small fw-medium">Nome / Referente o Attività *</label>
+                      <input type="text" class="form-control" id="clienteNome" name="name" disabled required />
+                    </div>
+                    <div class="col-sm-6">
+                      <label for="clienteEmail" class="form-label small fw-medium">Email *</label>
+                      <input type="email" class="form-control" id="clienteEmail" name="email" disabled required />
+                    </div>
+                    <div class="col-sm-6">
+                      <label for="clienteTelefono" class="form-label small fw-medium">Telefono</label>
+                      <input type="tel" class="form-control" id="clienteTelefono" name="phone" disabled />
+                    </div>
+                    <div class="col-12">
+                      <label for="richiestaDettagli" class="form-label small fw-medium">Descrizione della richiesta *</label>
+                      <textarea class="form-control" id="richiestaDettagli" name="message" rows="4" disabled required></textarea>
+                    </div>
+                    <div class="col-12">
+                      <button type="submit" id="btnInviaRichiesta" class="btn btn-wt-primary px-4" disabled>Invia richiesta</button>
+                    </div>
                   </div>
                 </div>
               </form>
+
+              <!-- Box conferma invio -->
+              <div id="supportoSuccessBox" class="alert alert-success d-none mb-0" role="alert">
+                <h3 class="h6 fw-bold mb-1">Richiesta inviata correttamente</h3>
+                <p class="small mb-3">
+                  Grazie per aver contattato WaveTronix ICT Solutions. Riceverai un riscontro appena possibile.
+                </p>
+                <button type="button" id="btnNuovaRichiesta" class="btn btn-sm btn-outline-success">
+                  Invia un'altra richiesta
+                </button>
+              </div>
             </div>
           </div>
 
@@ -200,7 +242,7 @@
                 Supporto informatico, sistemistica leggera e assistenza tecnica per attività locali e privati.
               </p>
               <hr />
-              <p class="small mb-1"><strong>Email:</strong> <span>[da completare]</span></p>
+              <p class="small mb-1"><strong>Email:</strong> <span>walterbolt1963@gmail.com</span></p>
               <p class="small mb-1"><strong>Zona operativa:</strong> <span>[da completare]</span></p>
               <p class="small mb-0"><strong>P. IVA:</strong> <span>[da completare]</span></p>
             </div>
@@ -225,5 +267,6 @@
   <script>
     document.getElementById('wtYear').textContent = new Date().getFullYear();
   </script>
+  <script src="assets/js/forms.js"></script>
 </body>
 </html>

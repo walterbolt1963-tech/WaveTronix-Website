@@ -222,3 +222,8 @@ body {
 .wt-footer a:hover {
   text-decoration: underline;
 }
+
+/* Compensa l'altezza della navbar sticky-top sul salto alle ancore */
+[id] {
+  scroll-margin-top: 84px;
+}
